@@ -10,4 +10,7 @@ Untuk deskripsi objek dan modul standar,  [The Python Standart Library](https://
 
 Tutorial ini tidak berusaha untuk menjadi komprehensif dan mencakup setiap fitur tunggal, atau bahkan setiap fitur yang umum digunakan. Alih-alih, ini memperkenalkan banyak fitur Python yang paling penting, dan akan memberi Anda ide bagus tentang rasa dan gaya bahasa. Setelah membacanya, Anda akan dapat membaca dan menulis modul dan program Python, dan Anda akan siap untuk mempelajari lebih lanjut tentang berbagai modul pustaka Python yang dijelaskan di  [The Python Standard Library ](https://docs.python.org/3.10/library/index.html#library-index).
 
-https://docs.python.org/3.10/tutorial/index.html
+> https://docs.python.org/3.10/tutorial/index.html
+> https://docs.python.org/3.10/index.html
+> https://docs.python.org/3.10/whatsnew/3.10.html
+> https://docs.python.org/3.10/using/windows.html
